@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego Pong</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="portada">
+        <h1>Juego PONG</h1>
+        <h2>Por: Kevin Cuadros Casanova</h2>
+        <p>(Presiona cualquier tecla para activar el sonido, luego 'Enter' para empezar)</p>
+    </div>
+
+    <canvas id="pong" width="800" height="400" style="display: none;"></canvas>
+
+    <audio id="introSound" src="sonido/fondo.mp3" loop></audio>
+    <audio id="collisionSound" src="sonido/colision.mp3"></audio>
+    <audio id="victorySound" src="sonido/congratulations.mp3"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
